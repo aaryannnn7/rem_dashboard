@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>REM Work Profile</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* Fade-in animation */
+    .fade-in {
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body class="bg-gray-100">
+
+<!-- NAVBAR -->
+<nav class="bg-white/70 backdrop-blur-md shadow-sm fixed w-full z-50 px-10 py-4 flex justify-between items-center">
+  <h1 class="font-semibold text-lg text-gray-800 tracking-wide">Aaryan Mhatre</h1>
+  <div class="space-x-8 text-sm text-gray-700 font-medium">
+    <a href="index.html" class="hover:text-green-500 transition">Home</a>
+    <a href="about.html" class="hover:text-green-500 transition">About Me</a>
+    <a href="work.html" class="hover:text-green-500 transition">My Work</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="h-screen flex items-center justify-center text-center text-white relative overflow-hidden">
+
+  <!-- Background -->
+  <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7"
+       class="absolute w-full h-full object-cover scale-105">
+
+  <!-- Gradient Overlay -->
+  <div class="absolute w-full h-full bg-gradient-to-br from-black/70 via-black/60 to-green-900/50"></div>
+
+  <!-- Content -->
+  <div class="relative z-10 px-6 max-w-3xl fade-in">
+
+    <h1 class="text-4xl md:text-6xl font-semibold leading-tight tracking-wide">
+      Renewable Energy<br>
+      <span class="text-green-400">Management Work Profile</span>
+    </h1>
+
+    <p class="mt-6 text-lg text-gray-200 leading-relaxed">
+      A curated portfolio showcasing sustainable energy insights, technical assignments,
+      and practical learning experiences in Renewable Energy Management.
+    </p>
+
+    <!-- Button -->
+    <a href="work.html"
+       class="mt-10 inline-block bg-green-500 px-8 py-3 rounded-full shadow-lg 
+              hover:bg-green-600 hover:scale-105 transition transform duration-300">
+       Explore My Work →
+    </a>
+
+  </div>
+
+</section>
+
+</body>
+</html>
